@@ -1,8 +1,8 @@
 {
   "name": "3D Konteyner Yükleme Simülatörü",
   "short_name": "Konteyner3D",
-  "start_url": "./index.html",
-  "scope": "./",
+    "start_url": "/konteyner-loader/index.html",
+  "scope": "/konteyner-loader/",
   "display": "standalone",
   "background_color": "#222222",
   "theme_color": "#222222",
@@ -20,3 +20,4 @@
     }
   ]
 }
+
